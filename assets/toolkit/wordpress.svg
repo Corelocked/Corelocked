@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="28" viewBox="0 0 103 28">
+  <title>WordPress</title>
+  <rect x="1" y="1" width="101" height="26" rx="4" fill="#155877" stroke="#a8ddf5" stroke-opacity=".72"/>
+  <path d="M9 9h7v7H9zm7 7h3v3h-3z" fill="#a8ddf5"/>
+  <text x="25" y="18.5" fill="#ffffff" font-family="Segoe UI, Liberation Sans, sans-serif" font-size="12.5" font-weight="700">WordPress</text>
+</svg>

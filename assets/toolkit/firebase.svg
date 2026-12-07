@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="95" height="28" viewBox="0 0 95 28">
+  <title>Firebase</title>
+  <rect x="1" y="1" width="93" height="26" rx="4" fill="#7f461d" stroke="#ffcc8a" stroke-opacity=".72"/>
+  <path d="M9 9h7v7H9zm7 7h3v3h-3z" fill="#ffcc8a"/>
+  <text x="25" y="18.5" fill="#ffffff" font-family="Segoe UI, Liberation Sans, sans-serif" font-size="12.5" font-weight="700">Firebase</text>
+</svg>

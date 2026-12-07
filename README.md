@@ -91,24 +91,15 @@ I’m Cedric, a full-stack developer who builds web, mobile, and desktop apps. M
 
 **Client sites**
 
-<img src="assets/toolkit/shopify.svg" alt="Shopify" height="28">
-<img src="assets/toolkit/liquid.svg" alt="Liquid" height="28">
-<img src="assets/toolkit/pagefly.svg" alt="PageFly" height="28">
-<img src="assets/toolkit/wordpress.svg" alt="WordPress" height="28">
-<img src="assets/toolkit/elementor.svg" alt="Elementor" height="28">
-<img src="assets/toolkit/php.svg" alt="PHP" height="28">
+<p><img src="assets/toolkit/shopify.svg" alt="Shopify" height="28"> <img src="assets/toolkit/liquid.svg" alt="Liquid" height="28"> <img src="assets/toolkit/pagefly.svg" alt="PageFly" height="28"> <img src="assets/toolkit/wordpress.svg" alt="WordPress" height="28"> <img src="assets/toolkit/elementor.svg" alt="Elementor" height="28"> <img src="assets/toolkit/php.svg" alt="PHP" height="28"></p>
 
 **Web apps**
 
-<img src="assets/toolkit/javascript.svg" alt="JavaScript" height="28">
-<img src="assets/toolkit/react.svg" alt="React" height="28">
-<img src="assets/toolkit/laravel.svg" alt="Laravel" height="28">
-<img src="assets/toolkit/firebase.svg" alt="Firebase" height="28">
+<p><img src="assets/toolkit/javascript.svg" alt="JavaScript" height="28"> <img src="assets/toolkit/react.svg" alt="React" height="28"> <img src="assets/toolkit/laravel.svg" alt="Laravel" height="28"> <img src="assets/toolkit/firebase.svg" alt="Firebase" height="28"></p>
 
 **Mobile and desktop**
 
-<img src="assets/toolkit/kotlin.svg" alt="Kotlin" height="28">
-<img src="assets/toolkit/rust.svg" alt="Rust" height="28">
+<p><img src="assets/toolkit/kotlin.svg" alt="Kotlin" height="28"> <img src="assets/toolkit/rust.svg" alt="Rust" height="28"></p>
 
 ## GitHub activity
 

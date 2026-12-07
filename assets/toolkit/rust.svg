@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="63" height="28" viewBox="0 0 63 28">
+  <title>Rust</title>
+  <rect x="1" y="1" width="61" height="26" rx="4" fill="#7e482b" stroke="#ffc6a0" stroke-opacity=".72"/>
+  <path d="M9 9h7v7H9zm7 7h3v3h-3z" fill="#ffc6a0"/>
+  <text x="25" y="18.5" fill="#ffffff" font-family="Segoe UI, Liberation Sans, sans-serif" font-size="12.5" font-weight="700">Rust</text>
+</svg>
