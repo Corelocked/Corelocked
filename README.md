@@ -1,85 +1,130 @@
-<h1 align="center">Cedric Joshua Palapuz</h1>
-
-<p align="center"><strong>Full-stack developer · Quezon City, Philippines</strong></p>
-
 <p align="center">
-  <a href="https://corelocked.github.io/" aria-label="Explore Cedric's 3D portfolio">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-night.png">
-      <img src="assets/portfolio-day.png" alt="Explore my 3D portfolio island with cherry trees, lanterns, and a red bridge" width="840">
-    </picture>
+  <a href="https://corelocked.github.io/">
+    <img src="assets/corelocked-banner.svg" alt="Cedric Joshua Palapuz, Corelocked. Full-stack developer from Quezon City, Philippines." width="900">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://corelocked.github.io/"><strong>🌸 Explore the world</strong></a> ·
-  <a href="https://corelocked.github.io/#arcade"><strong>🕹️ Play the arcade</strong></a> ·
-  <a href="https://corelocked.github.io/#github"><strong>🌱 Visit the GitHub garden</strong></a>
+  <a href="https://corelocked.github.io/"><strong>Explore my portfolio</strong></a> ·
+  <a href="https://corelocked.github.io/#arcade">Play the arcade</a> ·
+  <a href="https://corelocked.github.io/contact">Get in touch</a>
 </p>
 
-I build web, mobile, and desktop apps. My portfolio is a walkable 3D island where you can browse my work, play mini games, and explore my GitHub activity.
+## About me
 
-## Project log
-
-<details>
-<summary><strong>💰 Pitaka</strong> · Budgeting for the Philippines</summary>
-
-I led the web launch and mobile port. Pitaka replaces spreadsheet tracking with fast expense entry, real-time sync, and CSV export.
-
-**Built with** `React` `Vite` `Firebase`
-
-[Try Pitaka](https://pitaka-sigma.vercel.app/) · [Read the case study](https://corelocked.github.io/projects/pitaka/info)
-
-</details>
+I’m Cedric, a full-stack developer who builds web, mobile, and desktop apps. My projects range from a budgeting app for the Philippines to a voice and text assistant that won the 2026 Inabel Award for IoT Innovation.
 
 <details>
-<summary><strong>🗺️ Lakbay</strong> · Travel discovery and route planning</summary>
-
-For our thesis project, I led technical direction and backend integration for a Kotlin app that lets travelers discover places and plan routes from their phones.
-
-**Built with** `Kotlin` `Python` `Firebase`
-
-[Browse the source](https://github.com/Corelocked/Lakbay_Prototype) · [Read the case study](https://corelocked.github.io/projects/lakbay/info)
-
+<summary><strong>Take a look around my 3D portfolio</strong></summary>
+<br>
+<a href="https://corelocked.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-night.png">
+    <img src="assets/portfolio-day.png" alt="Enter my floating portfolio island with cherry trees, lanterns, and voxel buildings." width="840">
+  </picture>
+</a>
+<p>Walk around the island to browse my work, play mini games, or explore my <a href="https://corelocked.github.io/#github">GitHub contribution garden</a>.</p>
 </details>
 
-<details>
-<summary><strong>🏆 InnSight</strong> · 2026 Inabel Awards winner for IoT Innovation</summary>
+## Selected work
 
-InnSight answers hospitality questions by voice or text. It combines speech transcription with sentiment analysis to understand what guests need.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://corelocked.github.io/projects/pitaka/info">Pitaka</a></strong><br>
+      Personal budgeting for the Philippines, with fast expense entry and real-time sync.
+      <br><br><code>React</code> <code>Vite</code> <code>Firebase</code>
+      <details>
+        <summary>My role and demo</summary>
+        <p>I led the web launch and mobile port, including CSV export for people migrating from spreadsheets.</p>
+        <a href="https://pitaka-sigma.vercel.app/">Try Pitaka</a>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://corelocked.github.io/projects/lakbay/info">Lakbay</a></strong><br>
+      A travel app for finding destinations and planning routes from your phone.
+      <br><br><code>Kotlin</code> <code>Python</code> <code>Firebase</code>
+      <details>
+        <summary>My role and source</summary>
+        <p>I led technical direction and backend integration for our thesis project.</p>
+        <a href="https://github.com/Corelocked/Lakbay_Prototype">Browse the source</a>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://corelocked.github.io/projects/innsight/info">InnSight</a></strong><br>
+      A hospitality assistant for voice and text inquiries. Winner at the 2026 Inabel Awards.
+      <br><br><code>React</code> <code>Python</code>
+      <details>
+        <summary>How it works and demo</summary>
+        <p>It combines speech transcription and sentiment analysis to understand what guests need.</p>
+        <a href="https://innsight-mauve.vercel.app/">Try InnSight</a>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://corelocked.github.io/projects/blogshark/info">BlogShark</a></strong><br>
+      A publishing platform where writers share posts and readers discover new work.
+      <br><br><code>Laravel</code> <code>SQLite</code> <code>JavaScript</code>
+      <details>
+        <summary>My role and demo</summary>
+        <p>I built the frontend and backend, including the publishing and discovery flows.</p>
+        <a href="https://blogshark.vercel.app/">Visit BlogShark</a>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <strong><a href="https://corelocked.github.io/projects/nebuladm/info">NebulaDM</a></strong><br>
+      A native Windows download manager for direct downloads and torrents, with a companion browser extension.
+      <br><br><code>Rust</code> <code>egui</code> <code>reqwest</code>
+      <details>
+        <summary>My role and source</summary>
+        <p>I built the desktop interface, download engine, and browser handoff.</p>
+        <a href="https://github.com/Corelocked/NebulaDownloadManager">Browse the source</a>
+      </details>
+    </td>
+  </tr>
+</table>
 
-**Built with** `React` `Python`
+## Toolkit
 
-[Try InnSight](https://innsight-mauve.vercel.app/) · [Read the case study](https://corelocked.github.io/projects/innsight/info)
+**Client sites**
 
-</details>
+<img src="assets/toolkit/shopify.svg" alt="Shopify" height="28">
+<img src="assets/toolkit/liquid.svg" alt="Liquid" height="28">
+<img src="assets/toolkit/pagefly.svg" alt="PageFly" height="28">
+<img src="assets/toolkit/wordpress.svg" alt="WordPress" height="28">
+<img src="assets/toolkit/elementor.svg" alt="Elementor" height="28">
+<img src="assets/toolkit/php.svg" alt="PHP" height="28">
 
-<details>
-<summary><strong>📝 BlogShark</strong> · A publishing platform for bloggers</summary>
+**Web apps**
 
-I built the frontend and backend for a platform where writers can publish posts and readers can discover standout content.
+<img src="assets/toolkit/javascript.svg" alt="JavaScript" height="28">
+<img src="assets/toolkit/react.svg" alt="React" height="28">
+<img src="assets/toolkit/laravel.svg" alt="Laravel" height="28">
+<img src="assets/toolkit/firebase.svg" alt="Firebase" height="28">
 
-**Built with** `Laravel` `SQLite` `JavaScript`
+**Mobile and desktop**
 
-[Visit BlogShark](https://blogshark.vercel.app/) · [Read the case study](https://corelocked.github.io/projects/blogshark/info)
+<img src="assets/toolkit/kotlin.svg" alt="Kotlin" height="28">
+<img src="assets/toolkit/rust.svg" alt="Rust" height="28">
 
-</details>
+## GitHub activity
 
-<details>
-<summary><strong>⬇️ NebulaDM</strong> · A native Windows download manager</summary>
+<a href="https://corelocked.github.io/#github">
+  <img src="assets/github-activity.svg" alt="Public GitHub activity through December 7, 2026. 487 contributions across 45 active days. Longest streak 8 days." width="900">
+</a>
 
-NebulaDM brings direct downloads, torrents, and a browser extension into a single Windows app. I built the desktop interface, download engine, and browser handoff.
+<a href="https://github.com/Corelocked?tab=repositories">
+  <img src="assets/github-languages.svg" alt="Primary languages in 22 public repositories with a language: JavaScript 7, Python 5, Blade 2, Java 2, PHP 2, HTML 1, Kotlin 1, Rust 1, TypeScript 1." width="900">
+</a>
 
-**Built with** `Rust` `egui` `reqwest`
+Activity and repository snapshots through December 7, 2026. The language card uses GitHub’s primary language for each public repository with a detected language and excludes forks. [Explore the interactive contribution garden](https://corelocked.github.io/#github).
 
-[Browse the source](https://github.com/Corelocked/NebulaDownloadManager) · [Read the case study](https://corelocked.github.io/projects/nebuladm/info)
+---
 
-</details>
-
-## What I build with
-
-- **Client sites** · `Shopify` `Liquid` `PageFly` `WordPress` `Elementor` `PHP`
-- **Web apps** · `JavaScript` `React` `Laravel` `Firebase`
-- **Mobile and desktop** · `Kotlin` `Rust`
-
-[Get in touch](https://corelocked.github.io/contact) · [LinkedIn](https://www.linkedin.com/in/cedric-joshua-palapuz-85645524a/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/cedric-joshua-palapuz-85645524a/">LinkedIn</a> ·
+  <a href="https://github.com/Corelocked?tab=repositories">Repositories</a>
+</p>
