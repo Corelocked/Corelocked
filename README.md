@@ -75,13 +75,13 @@ I’m Cedric, a full-stack developer who builds web, mobile, and desktop apps. M
   </tr>
   <tr>
     <td colspan="2">
-      <strong><a href="https://corelocked.github.io/projects/nebuladm/info">NebulaDM</a></strong><br>
-      A native Windows download manager for direct downloads and torrents, with a companion browser extension.
-      <br><br><code>Rust</code> <code>egui</code> <code>reqwest</code>
+      <strong><a href="https://corelocked.github.io/projects/uni-launcher/info">Uni Launcher</a></strong><br>
+      A unified Windows game launcher that discovers and organizes PC games across Steam, Epic, Riot, Xbox, Minecraft, CurseForge, and Polyfrost OneClient.
+      <br><br><code>Rust</code> <code>Tauri 2</code> <code>SolidJS</code> <code>TypeScript</code> <code>SQLite</code>
       <details>
         <summary>My role and source</summary>
-        <p>I built the desktop interface, download engine, and browser handoff.</p>
-        <a href="https://github.com/Corelocked/NebulaDownloadManager">Browse the source</a>
+        <p>I built the native desktop app, automatic library watcher, cross-store duplicate grouping, playtime tracking with Discord Rich Presence, and save backups.</p>
+        <a href="https://github.com/Corelocked/UNI-LAUNCHER">Browse the source</a>
       </details>
     </td>
   </tr>
