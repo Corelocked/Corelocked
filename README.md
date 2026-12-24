@@ -12,7 +12,7 @@
 
 ## About me
 
-I’m Cedric, a full-stack developer who builds web, mobile, and desktop apps. My projects range from a budgeting app for the Philippines to a voice and text assistant that won the 2026 Inabel Award for IoT Innovation.
+I’m Cedric, a full-stack developer who builds web, mobile, and desktop apps. My projects range from a GPU-accelerated digital painting app in Rust to a budgeting app for the Philippines and a voice and text assistant that won the 2026 Inabel Award for IoT Innovation.
 
 <details>
 <summary><strong>Take a look around my 3D portfolio</strong></summary>
@@ -29,6 +29,28 @@ I’m Cedric, a full-stack developer who builds web, mobile, and desktop apps. M
 ## Selected work
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://corelocked.github.io/projects/icreate/info">iCreate</a></strong><br>
+      A GPU-accelerated digital painting app built from scratch in Rust for Windows and Android tablets.
+      <br><br><code>Rust</code> <code>wgpu</code> <code>egui</code> <code>Android NDK</code>
+      <details>
+        <summary>My role and highlights</summary>
+        <p>I engineered the sparse tiled GPU canvas, pressure and tilt brush engine, 128-layer compositing, ibis Paint QR/backup import, artwork gallery, and touch-first Android tablet interface.</p>
+        <a href="https://corelocked.github.io/projects/icreate/info">Read the case study</a>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://corelocked.github.io/projects/uni-launcher/info">Uni Launcher</a></strong><br>
+      A unified Windows game launcher that discovers and organizes PC games across Steam, Epic, Riot, Xbox, Minecraft, CurseForge, and Polyfrost OneClient.
+      <br><br><code>Rust</code> <code>Tauri 2</code> <code>SolidJS</code> <code>TypeScript</code> <code>SQLite</code>
+      <details>
+        <summary>My role and source</summary>
+        <p>I built the native desktop app, automatic library watcher, cross-store duplicate grouping, playtime tracking with Discord Rich Presence, and save backups.</p>
+        <a href="https://github.com/Corelocked/UNI-LAUNCHER">Browse the source</a>
+      </details>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://corelocked.github.io/projects/pitaka/info">Pitaka</a></strong><br>
@@ -70,18 +92,6 @@ I’m Cedric, a full-stack developer who builds web, mobile, and desktop apps. M
         <summary>My role and demo</summary>
         <p>I built the frontend and backend, including the publishing and discovery flows.</p>
         <a href="https://blogshark.vercel.app/">Visit BlogShark</a>
-      </details>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <strong><a href="https://corelocked.github.io/projects/uni-launcher/info">Uni Launcher</a></strong><br>
-      A unified Windows game launcher that discovers and organizes PC games across Steam, Epic, Riot, Xbox, Minecraft, CurseForge, and Polyfrost OneClient.
-      <br><br><code>Rust</code> <code>Tauri 2</code> <code>SolidJS</code> <code>TypeScript</code> <code>SQLite</code>
-      <details>
-        <summary>My role and source</summary>
-        <p>I built the native desktop app, automatic library watcher, cross-store duplicate grouping, playtime tracking with Discord Rich Presence, and save backups.</p>
-        <a href="https://github.com/Corelocked/UNI-LAUNCHER">Browse the source</a>
       </details>
     </td>
   </tr>
