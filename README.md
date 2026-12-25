@@ -36,7 +36,7 @@ I’m Cedric, a full-stack developer who builds web, mobile, and desktop apps. M
       <br><br><code>Rust</code> <code>wgpu</code> <code>egui</code> <code>Android NDK</code>
       <details>
         <summary>My role and highlights</summary>
-        <p>I engineered the sparse tiled GPU canvas, pressure and tilt brush engine, 128-layer compositing, ibis Paint QR/backup import, artwork gallery, and touch-first Android tablet interface.</p>
+        <p>I engineered the sparse tiled GPU canvas, dual and wet-mixing brush engine, layer folders and masks, Photoshop (.psd/.abr), Procreate, and ibis Paint imports, selections, liquify, distort, gradients, guides, editable text, timelapse video export, and touch-first Android tablet interface.</p>
         <a href="https://corelocked.github.io/projects/icreate/info">Read the case study</a>
       </details>
     </td>
