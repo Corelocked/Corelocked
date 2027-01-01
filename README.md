@@ -12,7 +12,7 @@
 
 ## About me
 
-I’m Cedric, a full-stack developer who builds web, mobile, and desktop apps. My projects range from a GPU-accelerated digital painting app in Rust to a budgeting app for the Philippines and a voice and text assistant that won the 2026 Inabel Award for IoT Innovation.
+I’m Cedric, a full-stack developer who builds web, mobile, and desktop apps. My work includes native Rust desktop applications, a budgeting app for the Philippines, open-source Windows shell extensions, and a voice and text assistant that won the 2026 Inabel Award for IoT Innovation.
 
 <details>
 <summary><strong>Take a look around my 3D portfolio</strong></summary>
@@ -37,16 +37,16 @@ I’m Cedric, a full-stack developer who builds web, mobile, and desktop apps. M
       <details>
         <summary>My role and highlights</summary>
         <p>I engineered the sparse tiled GPU canvas, dual and wet-mixing brush engine, layer folders and masks, Photoshop (.psd/.abr), Procreate, and ibis Paint imports, selections, liquify, distort, gradients, guides, editable text, timelapse video export, and touch-first Android tablet interface.</p>
-        <a href="https://corelocked.github.io/projects/icreate/info">Read the case study</a>
+        <a href="https://corelocked.github.io/projects/icreate/info">Read the case study</a> · <a href="https://github.com/Corelocked/I-CREATE/releases/latest">Download for Windows or Android</a>
       </details>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://corelocked.github.io/projects/uni-launcher/info">Uni Launcher</a></strong><br>
-      A unified Windows game launcher that discovers and organizes PC games across Steam, Epic, Riot, Xbox, Minecraft, CurseForge, and Polyfrost OneClient.
+      A unified Windows game launcher that discovers and organizes PC games across Steam, Epic, GOG, Battle.net, HoYoPlay, Riot, Xbox, Minecraft and other launchers.
       <br><br><code>Rust</code> <code>Tauri 2</code> <code>SolidJS</code> <code>TypeScript</code> <code>SQLite</code>
       <details>
         <summary>My role and source</summary>
-        <p>I built the native desktop app, automatic library watcher, cross-store duplicate grouping, playtime tracking with Discord Rich Presence, and save backups.</p>
+        <p>I built the native desktop app, automatic library watcher, cross-store duplicate grouping, playtime tracking with Discord Rich Presence, save backups, controller-friendly Big Picture mode, and library migration.</p>
         <a href="https://github.com/Corelocked/UNI-LAUNCHER">Browse the source</a>
       </details>
     </td>
@@ -95,7 +95,38 @@ I’m Cedric, a full-stack developer who builds web, mobile, and desktop apps. M
       </details>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://corelocked.github.io/projects/nebuladm/info">NebulaDM</a></strong><br>
+      Native Windows download manager prototype with resumable downloads, optional torrent support, and browser handoff.
+      <br><br><code>Rust</code> <code>egui</code> <code>reqwest</code> <code>librqbit</code>
+      <details>
+        <summary>My role and source</summary>
+        <p>I designed the download engine, native desktop interface, browser extension integration, installer packaging, and updater flow.</p>
+        <a href="https://github.com/Corelocked/NebulaDownloadManager">Browse the source</a>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://corelocked.github.io/projects/taskflow/info">TaskFlow</a></strong><br>
+      A personal task management web app for organizing tasks and tracking progress.
+      <br><br><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Firebase</code>
+      <details>
+        <summary>Source and demo</summary>
+        <a href="https://github.com/Corelocked/taskflow">Browse the source</a> · <a href="https://taskflow-pied-five.vercel.app/">Try TaskFlow</a>
+      </details>
+    </td>
+  </tr>
 </table>
+
+## Open-source contributions
+
+**[Smooth (Unofficial Fork)](https://corelocked.github.io/projects/smooth-fork/info)**
+
+An extension of [fursonek/Smooth](https://github.com/fursonek/smooth), a native Rust Windows 11 shell. My additions include wireless-device battery reporting through BatteryHub drivers, dedicated battery rings and charging indicators, opt-in WinRust file search/settings integration, and Antigravity usage-limit reporting.
+
+`Rust` `Win32` `Windows APIs`
+
+[My fork](https://github.com/Corelocked/smooth) · [Original project](https://github.com/fursonek/smooth)
 
 ## Toolkit
 
